@@ -1,0 +1,19 @@
+# stable-game-ab-cutover-java
+
+> A Java service that keeps game player assignments stable during an A/B backend migration.
+
+## What this repository proves
+
+User outcome: A compact service boundary that assigns a stable player backend and resolves the same player identity.
+Use case: game-backend-migration
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `INFRAI_API_KEY`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/GameCutoverServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
